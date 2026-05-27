@@ -1,0 +1,22 @@
+date,country,product_category,tariff_rate_pct,announcement_source,headline,url
+2018-03-08,Global,Steel,25.0,Section 232,Trump signs 25% steel tariffs under Section 232,
+2018-03-08,Global,Aluminum,10.0,Section 232,Trump signs 10% aluminum tariffs under Section 232,
+2018-07-06,China,Tech/Industrial,25.0,Section 301,US imposes 25% tariffs on $34B of Chinese tech goods,
+2019-09-01,China,Consumer Goods,15.0,Section 301,New 15% tariffs on Chinese consumer goods take effect,
+2020-01-15,China,Phase 1 Deal,7.5,Phase 1 Agreement,US reduces China tariffs to 7.5% under Phase 1 trade deal,
+2022-10-07,China,Tech,25.0,Export Controls,US expands chip export controls and tech tariffs on China,
+2024-05-14,China,EVs,100.0,Executive Order,Biden raises tariffs on Chinese EVs to 100%,
+2024-05-14,China,Tech,50.0,Executive Order,Biden raises tariffs on Chinese solar cells and chips to 50%,
+2025-02-01,China,All Goods,10.0,Executive Order,Trump adds blanket 10% tariff on all Chinese imports,
+2025-03-04,Mexico,All Goods,25.0,Executive Order,Trump imposes 25% tariffs on Mexican imports,
+2025-03-04,Canada,All Goods,25.0,Executive Order,Trump imposes 25% tariffs on Canadian imports,
+2025-03-04,China,All Goods,20.0,Executive Order,Trump raises China tariffs to 20% cumulative,
+2025-04-02,Global,All Goods,10.0,Liberation Day,Liberation Day: Trump announces 10% baseline tariff on all imports,
+2025-04-09,China,All Goods,145.0,Escalation,US raises tariffs on China to 145% after retaliation,
+2025-04-09,Global,All Goods,90.0,90-day Pause,Trump pauses reciprocal tariffs for 90 days for most countries,
+2026-05-01,EU,General,25.0,Times of Malta,"Trump to raise US tariffs on EU cars, trucks to 25%",https://timesofmalta.com/article/trump-raise-us-tariffs-eu-cars-trucks-25.1127810
+2026-05-12,Global,General,10.0,Thegatewaypundit.com,JUST IN: Federal Appeals Court Pauses Lower Court Ruling Against Trump’s Backup Tariff Plan,https://www.thegatewaypundit.com/2026/05/just-federal-appeals-court-pauses-lower-court-ruling/
+2026-05-13,India,General,15.0,The Times of India,"Robert Kiyosaki, Rich Dad Poor Dad author, warns global economy is about to crash in 2026, but says it's a good news, here's why",https://economictimes.indiatimes.com/news/new-updates/robert-kiyosaki-rich-dad-poor-dad-authors-latest-warning-for-gold-and-silver-investors-goes-viral-as-india-hikes-duty/articleshow/131057984.cms
+2026-05-15,India,General,50.0,The Times of India,India spots an export champion in a sector tariffs failed to sink,https://economictimes.indiatimes.com/news/economy/foreign-trade/seafood-india-export-pli-scheme-india-spots-an-export-champion-in-a-sector-tariffs-failed-to-sink/articleshow/131113298.cms
+2026-05-18,EU,General,25.0,Crypto Briefing,Trump threatens to reimpose 25% tariffs on EU autos as trade deal falters,https://cryptobriefing.com/trump-eu-auto-tariffs-trade-deal/
+2026-05-20,EU,General,15.0,Associated Press,EU overcomes fierce internal debate to agree on tariff deal with the US,https://apnews.com/article/brussels-eu-strasbourg-parliament-us-tariffs-trade-deal-be3a93dacbc05f888edbdd179c81f729
