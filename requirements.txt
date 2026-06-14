@@ -1,0 +1,12 @@
+# Data Engineering & Pipeline
+pandas
+numpy
+kaggle
+
+# Visualization Dashboard & Widgets
+plotly
+ipywidgets
+
+# Static Exploratory Analysis
+matplotlib
+seaborn

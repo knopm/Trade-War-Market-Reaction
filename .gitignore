@@ -1,0 +1,18 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter Notebook automatic backups
+.ipynb_checkpoints/
+
+# Ignore local virtual environments
+venv/
+.venv/
+env/
+
+# Ignore data folders (keep data local, push code structure!)
+data/raw/
+data/processed/
+
+# Ignore OS-specific clutter (like Mac folder properties)
+.DS_Store
